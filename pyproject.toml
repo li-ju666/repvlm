@@ -1,0 +1,15 @@
+[project]
+name = "refvlm"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "flow-matching>=1.0.10",
+    "matplotlib>=3.10.9",
+    "open-clip-torch>=3.3.0",
+    "scipy>=1.17.1",
+    "torch>=2.11.0",
+    "transformers>=5.8.1",
+    "webdataset>=1.0.2",
+]
